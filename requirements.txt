@@ -1,4 +1,4 @@
-tornado==6.6.1
+tornado==6.6.2
 isodate==0.7.2
 pytest==9.2.0
 pytest-asyncio==1.5.0
